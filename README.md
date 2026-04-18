@@ -9,7 +9,7 @@
 ### 👨‍💻 Sobre mí
 
 Desarrollador en formación enfocado en el desarrollo de aplicaciones web.  
-Interesado en mejorar constantemente mis habilidades técnicas y crear soluciones eficientes y escalables.  
+Interesado en mejorar constantemente mis habilidades técnicas y crear soluciones eficientes.
 
 ---
 
