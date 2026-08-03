@@ -27,7 +27,8 @@ Interesado en mejorar constantemente mis habilidades técnicas y crear solucione
 ### 📫 Contacto
 
 [![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8)](https://github.com/Zarck-OuO)
-[![Correo](zarck430@gmail.com)
+
+zarck430@gmail.com
 
 ---
 
