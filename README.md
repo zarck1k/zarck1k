@@ -27,9 +27,7 @@ Interesado en mejorar constantemente mis habilidades técnicas y crear solucione
 ### 📫 Contacto
 
 [![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8)](https://github.com/Zarck-OuO)
-[![Instagram](https://img.shields.io/badge/Instagram-0F172A?style=for-the-badge&logo=instagram&logoColor=F472B6)](https://instagram.com/moiseszrk)
-[![Facebook](https://img.shields.io/badge/Facebook-0F172A?style=for-the-badge&logo=facebook&logoColor=60A5FA)](https://www.facebook.com/moiseszrk)
-[![Discord](https://img.shields.io/badge/Discord-0F172A?style=for-the-badge&logo=discord&logoColor=818CF8)](https://discord.com/users/zarck2998)
+Correo: zarck430@gmail.com
 
 ---
 
